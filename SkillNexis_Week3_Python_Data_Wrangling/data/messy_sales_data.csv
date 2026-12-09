@@ -1,0 +1,22 @@
+Order_ID,Customer,Category,Quantity,Unit_Price,Order_Date,City
+1,Arun,Electronics,2.0,15000.0,2026-01-05,Chennai
+2,Bala,Furniture,1.0,8000.0,2026-01-07,Cuddalore
+3,Charan,Electronics,1.0,12000.0,2026-01-10,
+4,Divya,Office Supplies,5.0,300.0,2026-01-12,Chennai
+5,Ezhil,Furniture,,6000.0,2026-01-15,Villupuram
+6,Farah,Office Supplies,3.0,,2026-01-18,Chennai
+7,Gokul,Electronics,1.0,18000.0,2026-01-20,Pondicherry
+8,Hari,Furniture,2.0,7500.0,2026-01-22,Cuddalore
+9,Isha,Office Supplies,4.0,250.0,2026-01-25,Chennai
+10,Jaya,Electronics,1.0,14000.0,2026-01-28,Villupuram
+11,Kavin,Furniture,2.0,9000.0,2026-02-02,Chennai
+12,Latha,Office Supplies,6.0,200.0,2026-02-05,Cuddalore
+13,Mani,Electronics,1.0,16000.0,2026-02-08,Chennai
+14,Nila,Furniture,1.0,8500.0,2026-02-11,Pondicherry
+15,Oviya,Office Supplies,2.0,350.0,2026-02-14,Villupuram
+16,Pranav,Electronics,2.0,15500.0,2026-02-17,Chennai
+17,Ravi,Furniture,1.0,7000.0,2026-02-20,Cuddalore
+18,Sara,Office Supplies,3.0,275.0,2026-02-23,Chennai
+19,Thiru,Electronics,1.0,17000.0,2026-02-26,Pondicherry
+20,Uma,Furniture,2.0,8200.0,2026-03-01,Villupuram
+2,Bala,Furniture,1.0,8000.0,2026-01-07,Cuddalore

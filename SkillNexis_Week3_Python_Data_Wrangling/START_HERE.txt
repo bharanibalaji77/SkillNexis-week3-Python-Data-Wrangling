@@ -1,0 +1,5 @@
+START HERE
+
+Open notebooks/SkillNexis_Week3_Python_Data_Wrangling.ipynb in Google Colab or Jupyter.
+Run cells from top to bottom. The practice CSV is in data/messy_sales_data.csv.
+The cleaned CSV is saved to outputs/cleaned_sales_data.csv.
